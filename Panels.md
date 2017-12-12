@@ -25,4 +25,4 @@ Just add **primary** to the panel class. like that:
 </div>
 ```
 
-It's colored! You can also add **secondary**, **danger**, **warning**, **success** instead of primary for several contexts.
+It's colored! You can also add **secondary**, **danger**, **warning**, **success** instead of primary for several contexts. *Note: Of course you can only add one context class to the Panel. Not all)*
