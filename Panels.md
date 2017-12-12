@@ -41,7 +41,7 @@ Instead of adding **primary** to the HTML structure, we add it to our LESS. The 
 }
 ```
 And the Panel is shown in the Primary color.
-If you want to save more HTML code you can also add the panel mixin to th LESS:
+If you want to save more HTML code you can also add the panel mixin to the LESS:
 
 ``` html
 <div class="information--panel">
