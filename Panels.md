@@ -49,7 +49,6 @@ If you want to save more HTML code you can also add the panel mixin to the LESS:
 </div>
 ```
 
-Instead of adding **primary** to the HTML structure, we add it to our LESS. The LESS file could look like this:
 ```css
 .information--panel {
      .panel;
