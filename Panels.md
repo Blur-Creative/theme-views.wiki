@@ -1,6 +1,4 @@
-# Panels
-
-Less Cheatsheet for Panel Elements
+Cheatsheet for Panel Elements
 
 ## Context-based Panels
 
@@ -16,7 +14,7 @@ You can simply create a Basic Panel with the following code.
 ```
 
 As far as good. Now we want to have a colored Panel with the Primary color of our Theme.
-Just add **primary** to the panel class. like that:
+Just add **primary** to the panel class. Like that:
 
 ``` html
 <div class="panel primary">
@@ -26,3 +24,20 @@ Just add **primary** to the panel class. like that:
 ```
 
 It's colored! You can also add **secondary**, **danger**, **warning**, **success** instead of primary for several contexts. *Note: Of course you can only add one context class to the Panel. Not all)*
+
+Now let's have a look how you can easily add the context panel classes to your LESS without touching any of the HTML structure.
+For example we have a panel with the class .information--panel. Like that:
+
+``` html
+<div class="panel information--panel">
+     <!-- here comes the content -->
+</div>
+```
+
+Instead of adding **primary** to the HTML structure, we add it to our LESS. The LESS file could look like this:
+```css
+.information--panel {
+     .panel.primary;
+}
+```
+And the Panel is shown in the Primary color.
