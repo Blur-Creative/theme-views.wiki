@@ -55,3 +55,40 @@ If you want to save more HTML code you can also add the panel mixin to the LESS:
      .panel.primary;
 }
 ```
+
+## sizes
+
+We also implement two different Panel sizes.
+You can simply create a small (**small**) or a large (**large**) Panel size with the following code.
+
+``` html
+<div class="panel small">
+     <h3 class="panel--title">Panel title</h3>
+     <div class="panel--body">Panel body</div>
+     <div class="panel--footer">Panel footer</div>
+</div>
+```
+
+``` html
+<div class="panel large">
+     <h3 class="panel--title">Panel title</h3>
+     <div class="panel--body">Panel body</div>
+     <div class="panel--footer">Panel footer</div>
+</div>
+```
+
+As mentioned above you can also add it to your LESS file:
+
+```css
+.information--panel {
+     .panel.small;
+}
+```
+
+and that's your HTML:
+
+``` html
+<div class="panel information--panel">
+     <!-- here comes the content -->
+</div>
+```
